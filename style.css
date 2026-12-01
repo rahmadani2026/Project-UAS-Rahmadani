@@ -1,0 +1,590 @@
+
+/* =========================================
+   BAGIAN 1: WARNA UTAMA WEBSITE
+========================================= */
+
+/* :root digunakan untuk menyimpan variabel warna agar bisa digunakan berulang */
+:root {
+    --burgundy: #4B0F1E; /* Menentukan warna burgundy gelap */
+    --wine: #6D1D32; /* Menentukan warna merah anggur */
+    --berry: #8E2B44; /* Menentukan warna burgundy sedang */
+    --pink: #B23C59; /* Menentukan warna pink */
+    --rose: #CC5671; /* Menentukan warna rose */
+    --soft-pink: #E07A94; /* Menentukan warna pink lembut */
+    --light-pink: #F7D6DC; /* Menentukan warna pink muda */
+    --white-pink: #FFF8F9; /* Menentukan warna putih kemerahan */
+}
+
+
+/* =========================================
+   BAGIAN 2: PENGATURAN DASAR WEBSITE
+========================================= */
+
+/* Tanda * digunakan untuk memilih seluruh elemen HTML */
+* {
+    box-sizing: border-box; /* Memasukkan padding dan border ke dalam ukuran elemen */
+}
+
+/* Mengatur elemen HTML secara keseluruhan */
+html {
+    scroll-behavior: smooth; /* Membuat perpindahan halaman menjadi halus */
+}
+
+/* Mengatur tampilan dasar seluruh halaman */
+body {
+    margin: 0; /* Menghilangkan jarak luar bawaan browser */
+    font-family: Arial, sans-serif; /* Mengatur jenis huruf website */
+    background-color: var(--white-pink); /* Mengatur warna latar halaman */
+    color: var(--burgundy); /* Mengatur warna tulisan utama */
+    line-height: 1.6; /* Mengatur jarak antarbaris tulisan */
+}
+
+
+/* =========================================
+   BAGIAN 3: HEADER / BERANDA
+========================================= */
+
+/* Memilih elemen header */
+header {
+    background-color: var(--burgundy); /* Memberi warna latar header */
+    color: white; /* Mengubah warna tulisan menjadi putih */
+    text-align: center; /* Membuat isi header rata tengah */
+    padding: 30px 15px; /* Memberi ruang bagian dalam atas-bawah dan kiri-kanan */
+}
+
+/* Mengatur judul utama di dalam header */
+header h1 {
+    margin: 0; /* Menghilangkan jarak luar judul */
+    letter-spacing: 2px; /* Memberi jarak antarhuruf */
+}
+
+/* Mengatur paragraf yang berada di dalam header */
+header p {
+    margin: 8px 0; /* Memberi jarak atas-bawah pada paragraf */
+}
+
+
+/* =========================================
+   BAGIAN 4: TOMBOL UMUM
+========================================= */
+
+/* Mengatur seluruh tombol pada website */
+button {
+    background-color: var(--rose); /* Memberi warna latar tombol */
+    color: white; /* Mengatur warna tulisan tombol */
+    border: none; /* Menghilangkan garis tepi tombol */
+    padding: 10px 16px; /* Memberi ruang bagian dalam tombol */
+    border-radius: 6px; /* Membuat sudut tombol melengkung */
+    cursor: pointer; /* Mengubah kursor menjadi tangan saat diarahkan */
+    font-size: 14px; /* Mengatur ukuran tulisan tombol */
+    transition: background-color 0.3s ease; /* Membuat perubahan warna lebih halus */
+}
+
+/* Mengatur tampilan tombol ketika kursor diarahkan */
+button:hover {
+    background-color: var(--pink); /* Mengubah warna tombol saat disentuh kursor */
+}
+
+
+/* =========================================
+   BAGIAN 5: MENU NAVIGASI
+========================================= */
+
+/* Mengatur seluruh area menu navigasi */
+nav {
+    background-color: var(--wine); /* Memberi warna latar menu */
+
+    display: flex; /* Mengaktifkan pengaturan Flexbox */
+    flex-direction: row; /* Menyusun menu dari kiri ke kanan */
+    justify-content: center; /* Menempatkan kumpulan menu di tengah */
+    align-items: center; /* Menyamakan posisi menu secara vertikal */
+
+    flex-wrap: nowrap; /* Mencegah menu turun ke baris berikutnya */
+
+    gap: 8px; /* Memberi jarak antar-menu */
+    padding: 12px; /* Memberi ruang di dalam area navigasi */
+
+    width: 100%; /* Membuat navigasi memenuhi lebar halaman */
+    box-sizing: border-box; /* Memasukkan padding ke dalam perhitungan lebar */
+
+    position: sticky; /* Membuat navigasi tetap terlihat saat halaman digulir */
+    top: 0; /* Menempelkan navigasi pada bagian atas layar */
+    z-index: 10; /* Menempatkan navigasi di atas elemen lain */
+
+    overflow-x: auto; /* Mengizinkan navigasi digeser ke samping jika layar sempit */
+    overflow-y: hidden; /* Menyembunyikan guliran vertikal pada navigasi */
+}
+
+/* Mengatur setiap tautan yang berada di dalam navigasi */
+nav a {
+    color: white; /* Mengatur warna tulisan menu */
+    text-decoration: none; /* Menghilangkan garis bawah tautan */
+
+    display: block; /* Membuat setiap tautan menjadi elemen blok */
+
+    flex: 0 0 auto; /* Menjaga ukuran tautan agar tidak menyusut */
+
+    white-space: nowrap; /* Mencegah tulisan menu turun ke baris kedua */
+
+    padding: 8px 12px; /* Memberi ruang di dalam setiap tautan */
+    margin: 0; /* Menghilangkan jarak luar tambahan */
+
+    border-radius: 5px; /* Membuat sudut tautan melengkung */
+
+    line-height: 1.5; /* Mengatur tinggi baris tulisan */
+    text-align: center; /* Membuat tulisan menu rata tengah */
+}
+
+/* Mengatur tampilan tautan saat kursor diarahkan */
+nav a:hover {
+    background-color: var(--rose); /* Mengubah warna latar menu saat disentuh kursor */
+}
+
+
+/* =========================================
+   BAGIAN 6: KONTEN UTAMA
+========================================= */
+
+/* Mengatur bagian utama yang menampung seluruh informasi */
+main {
+    width: 90%; /* Mengatur lebar konten utama sebesar 90% */
+    max-width: 900px; /* Membatasi lebar maksimal konten */
+    margin: 25px auto; /* Memberi jarak atas-bawah dan menempatkan konten di tengah */
+}
+
+/* Mengatur jarak bagian tujuan navigasi dari atas */
+section[id] {
+    scroll-margin-top: 80px; /* Memberi ruang agar judul tidak tertutup menu sticky */
+}
+
+
+/* =========================================
+   BAGIAN 7: PROFIL
+========================================= */
+
+/* Mengatur kotak profil singkat */
+.profil {
+    background-color: var(--light-pink); /* Memberi warna latar profil */
+    text-align: center; /* Membuat isi profil rata tengah */
+    padding: 25px; /* Memberi ruang di dalam kotak profil */
+    border-radius: 10px; /* Membuat sudut kotak melengkung */
+    margin-bottom: 20px; /* Memberi jarak di bawah kotak profil */
+}
+
+/* Mengatur foto profil */
+.profil img {
+    width: 150px; /* Mengatur lebar foto */
+    height: 150px; /* Mengatur tinggi foto */
+    object-fit: cover; /* Menyesuaikan foto tanpa mengubah perbandingan bentuk */
+    border-radius: 10px; /* Membuat sudut foto melengkung */
+    border: 3px solid white; /* Memberi garis tepi putih pada foto */
+}
+
+
+/* =========================================
+   BAGIAN 8: KARTU INFORMASI
+========================================= */
+
+/* Mengatur semua kotak informasi yang menggunakan class kartu */
+.kartu {
+    background-color: white; /* Memberi warna latar putih pada kartu */
+    padding: 22px; /* Memberi ruang di dalam kartu */
+    margin-bottom: 20px; /* Memberi jarak antar-kartu */
+
+    border: 1px solid var(--light-pink); /* Memberi garis tepi berwarna pink muda */
+    border-radius: 10px; /* Membuat sudut kartu melengkung */
+
+    box-shadow: 0 3px 8px rgba(75, 15, 30, 0.08); /* Memberi efek bayangan tipis */
+}
+
+/* Mengatur judul utama di dalam kartu */
+.kartu h2 {
+    color: var(--berry); /* Mengatur warna judul kartu */
+    border-bottom: 2px solid var(--light-pink); /* Memberi garis bawah judul */
+    padding-bottom: 8px; /* Memberi jarak antara judul dan garis bawah */
+    margin-top: 0; /* Menghilangkan jarak atas judul */
+}
+
+/* Mengatur judul kecil di dalam kartu */
+.kartu h3 {
+    color: var(--wine); /* Mengatur warna judul kecil */
+}
+
+
+/* =========================================
+   BAGIAN 9: RIWAYAT PENDIDIKAN
+========================================= */
+
+/* Mengatur setiap kotak informasi pendidikan */
+.pendidikan-item {
+    background-color: var(--white-pink); /* Memberi warna latar kotak pendidikan */
+
+    border-left: 4px solid var(--rose); /* Memberi garis berwarna rose di sebelah kiri */
+
+    padding: 12px 15px; /* Memberi ruang di dalam kotak */
+    margin-bottom: 12px; /* Memberi jarak antar-kotak pendidikan */
+
+    border-radius: 5px; /* Membuat sudut kotak sedikit melengkung */
+}
+
+/* Mengatur judul di dalam kotak pendidikan */
+.pendidikan-item h3 {
+    margin-top: 0; /* Menghilangkan jarak atas judul */
+    margin-bottom: 5px; /* Memberi jarak bawah judul */
+}
+
+
+/* =========================================
+   BAGIAN 10: MOTTO DAN CERITA
+========================================= */
+
+/* Mengatur kotak motto hidup */
+.motto {
+    background-color: var(--light-pink); /* Memberi warna latar motto */
+    padding: 15px; /* Memberi ruang di dalam kotak motto */
+    border-radius: 25px; /* Membuat sudut kotak membulat */
+    text-align: center; /* Membuat tulisan rata tengah */
+}
+
+/* Mengatur kotak cerita singkat */
+.cerita {
+    background-color: var(--soft-pink); /* Memberi warna latar cerita */
+    padding: 15px; /* Memberi ruang di dalam kotak cerita */
+    border-radius: 25px; /* Membuat sudut kotak membulat */
+    text-align: center; /* Membuat tulisan rata tengah */
+    margin-top: 12px; /* Memberi jarak antara kotak cerita dan motto */
+}
+
+
+/* =========================================
+   BAGIAN 11: FORMULIR PESAN
+========================================= */
+
+/* Mengatur label pada formulir */
+form label {
+    display: block; /* Membuat label berada pada baris tersendiri */
+    margin-top: 12px; /* Memberi jarak atas pada label */
+    font-weight: bold; /* Membuat tulisan label menjadi tebal */
+}
+
+/* Mengatur kolom input dan textarea */
+form input,
+form textarea {
+    width: 100%; /* Membuat kolom memenuhi lebar formulir */
+    padding: 10px; /* Memberi ruang di dalam kolom */
+
+    margin-top: 5px; /* Memberi jarak antara label dan kolom */
+
+    border: 1px solid var(--soft-pink); /* Memberi garis tepi kolom */
+    border-radius: 5px; /* Membuat sudut kolom melengkung */
+
+    font-family: Arial, sans-serif; /* Menyamakan jenis huruf dengan website */
+    font-size: 14px; /* Mengatur ukuran tulisan di dalam kolom */
+}
+
+/* Mengatur kolom untuk menulis pesan */
+form textarea {
+    min-height: 100px; /* Menentukan tinggi minimal kolom pesan */
+    resize: vertical; /* Mengizinkan pengguna mengubah tinggi kolom */
+}
+
+/* Mengatur tombol kirim pesan */
+form button {
+    margin-top: 15px; /* Memberi jarak antara tombol dan kolom sebelumnya */
+}
+
+/* Mengatur tulisan hasil pemeriksaan formulir */
+#hasil {
+    font-weight: bold; /* Membuat tulisan hasil menjadi tebal */
+}
+
+
+/* =========================================
+   BAGIAN 12: FOOTER
+========================================= */
+
+/* Mengatur bagian penutup website */
+footer {
+    background-color: var(--burgundy); /* Memberi warna latar footer */
+    color: white; /* Mengatur warna tulisan footer */
+    text-align: center; /* Membuat tulisan rata tengah */
+    padding: 15px; /* Memberi ruang di dalam footer */
+    margin-top: 30px; /* Memberi jarak antara konten dan footer */
+}
+
+
+/* =========================================
+   BAGIAN 13: TOMBOL KEMBALI KE ATAS
+========================================= */
+
+/* Mengatur tampilan tombol kembali ke atas */
+#tombolAtas {
+    display: none; /* Menyembunyikan tombol saat halaman pertama kali dibuka */
+
+    position: fixed; /* Membuat tombol tetap pada posisi layar */
+
+    right: 20px; /* Mengatur jarak tombol dari sisi kanan */
+    bottom: 20px; /* Mengatur jarak tombol dari sisi bawah */
+
+    width: 45px; /* Mengatur lebar tombol */
+    height: 45px; /* Mengatur tinggi tombol */
+
+    border-radius: 50%; /* Membuat tombol berbentuk lingkaran */
+    font-size: 20px; /* Mengatur ukuran simbol panah */
+
+    z-index: 20; /* Menempatkan tombol di atas elemen lain */
+}
+
+
+/* =========================================
+   BAGIAN 14: MODE GELAP
+========================================= */
+
+/* Mengubah warna latar dan tulisan ketika class gelap aktif */
+body.gelap {
+    background-color: #3e262e; /* Mengubah latar halaman menjadi gelap */
+    color: #F7D6DC; /* Mengubah warna tulisan menjadi pink muda */
+}
+
+/* Mengatur kartu ketika mode gelap aktif */
+body.gelap .kartu {
+    background-color: #784557; /* Mengubah latar kartu menjadi ungu kemerahan */
+    border-color: var(--berry); /* Mengubah warna garis kartu */
+}
+
+/* Mengatur kotak pendidikan ketika mode gelap aktif */
+body.gelap .pendidikan-item {
+    background-color: #4B2B35; /* Mengubah latar kotak pendidikan */
+}
+
+/* Mengatur kotak motto ketika mode gelap aktif */
+body.gelap .motto {
+    background-color: #4B2B35; /* Mengubah latar kotak motto */
+}
+
+/* Mengatur kotak cerita ketika mode gelap aktif */
+body.gelap .cerita {
+    background-color: #4B2B35; /* Mengubah latar kotak cerita */
+}
+
+/* Mengatur kolom formulir ketika mode gelap aktif */
+body.gelap form input,
+body.gelap form textarea {
+    background-color: #38232A; /* Mengubah latar kolom menjadi gelap */
+    color: white; /* Mengubah tulisan kolom menjadi putih */
+    border-color: var(--rose); /* Mengubah warna garis kolom */
+}
+
+/* Mengatur warna judul kartu ketika mode gelap aktif */
+body.gelap .kartu h2,
+body.gelap .kartu h3 {
+    color: var(--light-pink); /* Mengubah warna judul menjadi pink muda */
+}
+
+
+/* =========================================
+   BAGIAN 15: KOLOM TANGGAL LAHIR
+========================================= */
+
+/* Mengatur tampilan kolom pemilihan tanggal lahir */
+#tanggalLahir {
+    padding: 10px; /* Memberi ruang di dalam kolom */
+
+    border: 1px solid #A9CCE3; /* Memberi garis tepi berwarna biru muda */
+    border-radius: 8px; /* Membuat sudut kolom melengkung */
+
+    background-color: white; /* Memberi warna latar putih */
+    color: #34495E; /* Mengatur warna tulisan tanggal */
+
+    font-size: 14px; /* Mengatur ukuran tulisan */
+    cursor: pointer; /* Mengubah kursor menjadi tangan */
+
+    margin: 8px 0; /* Memberi jarak atas dan bawah */
+}
+
+
+/* =========================================
+   BAGIAN 16: TAMPILAN LAYAR KECIL
+========================================= */
+
+/* Menerapkan pengaturan khusus ketika lebar layar maksimal 600 piksel */
+@media (max-width: 600px) {
+
+    /* Mengatur navigasi pada layar kecil */
+    nav {
+        justify-content: flex-start; /* Memulai susunan menu dari sisi kiri */
+        gap: 3px; /* Mengurangi jarak antar-menu */
+        padding: 10px; /* Mengurangi ruang dalam navigasi */
+    }
+
+    /* Mengatur tautan navigasi pada layar kecil */
+    nav a {
+        padding: 7px; /* Mengurangi ruang dalam setiap tautan */
+        font-size: 13px; /* Mengecilkan ukuran tulisan menu */
+    }
+
+    /* Mengatur lebar konten utama pada layar kecil */
+    main {
+        width: 94%; /* Memperlebar area konten pada layar kecil */
+    }
+
+    /* Mengurangi ruang dalam kartu pada layar kecil */
+    .kartu {
+        padding: 16px; /* Mengurangi padding kartu */
+    }
+
+    /* Mengatur ukuran foto profil pada layar kecil */
+    .profil img {
+        width: 130px; /* Mengurangi lebar foto */
+        height: 130px; /* Mengurangi tinggi foto */
+    }
+}
+
+
+/* ============================================= */
+/* BAGIAN 3.6: ORGANISASI DAN PENGALAMAN */
+/* ============================================= */
+
+
+/* Mengatur jarak bagian galeri di dalam kartu pengalaman */
+#pengalaman .daftar-galeri {
+    display: grid; /* Menyusun kartu galeri menggunakan sistem grid */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Menyesuaikan jumlah kolom dengan ukuran layar */
+    gap: 20px; /* Memberikan jarak antar kartu */
+    margin-top: 15px; /* Memberikan jarak dari tulisan kategori */
+    margin-bottom: 30px; /* Memberikan jarak sebelum bagian berikutnya */
+}
+
+
+/* Mengatur tampilan setiap kartu foto */
+#pengalaman .kartu-galeri {
+    background-color: white; /* Memberikan warna latar belakang kartu */
+    padding: 15px; /* Memberikan ruang di dalam kartu */
+    border-radius: 12px; /* Membuat sudut kartu melengkung */
+    text-align: center; /* Membuat tulisan berada di tengah */
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12); /* Memberikan bayangan pada kartu */
+    transition: transform 0.3s; /* Membuat perubahan tampilan lebih halus */
+}
+
+
+/* Mengatur tampilan kartu saat diarahkan kursor */
+#pengalaman .kartu-galeri:hover {
+    transform: translateY(-4px); /* Mengangkat kartu sedikit ke atas */
+}
+
+
+/* Mengatur ukuran foto sertifikat, PKL, dan proyek */
+#pengalaman .foto-galeri {
+    width: 100%; /* Membuat foto memenuhi lebar kartu */
+    height: 170px; /* Menentukan tinggi foto */
+    object-fit: contain; /* Menampilkan seluruh bagian foto tanpa memotongnya */
+    background-color: #f5f5f5; /* Memberikan latar belakang pada area foto */
+    border-radius: 8px; /* Membuat sudut foto melengkung */
+    cursor: pointer; /* Mengubah kursor menjadi tanda klik */
+    transition: transform 0.3s; /* Membuat efek foto lebih halus */
+}
+
+
+/* Memberikan efek ketika foto diarahkan kursor */
+#pengalaman .foto-galeri:hover {
+    transform: scale(1.04); /* Memperbesar foto sedikit */
+}
+
+
+/* Mengatur judul setiap kartu galeri */
+#pengalaman .kartu-galeri h4 {
+    color: var(--wine); /* Menggunakan warna utama website */
+    margin-top: 12px; /* Memberikan jarak atas */
+    margin-bottom: 8px; /* Memberikan jarak bawah */
+}
+
+
+/* Mengatur keterangan setiap foto */
+#pengalaman .kartu-galeri p {
+    color: #666; /* Memberikan warna tulisan abu-abu */
+    font-size: 14px; /* Mengatur ukuran tulisan */
+    line-height: 1.5; /* Mengatur jarak antarbaris */
+}
+
+
+/* ============================================= */
+/* MODAL PEMBESAR FOTO */
+/* ============================================= */
+
+
+/* Mengatur jendela pembesar foto */
+.modal-sertifikat {
+    display: none; /* Menyembunyikan modal sebelum foto diklik */
+    position: fixed; /* Membuat modal tetap pada layar */
+    z-index: 1000; /* Membuat modal berada di atas elemen lain */
+    inset: 0; /* Membuat modal memenuhi seluruh layar */
+    background-color: rgba(0, 0, 0, 0.9); /* Memberikan latar belakang gelap transparan */
+    justify-content: center; /* Menempatkan isi secara horizontal di tengah */
+    align-items: center; /* Menempatkan isi secara vertikal di tengah */
+    flex-direction: column; /* Menyusun foto dan keterangan secara vertikal */
+    padding: 20px; /* Memberikan jarak dari tepi layar */
+    box-sizing: border-box; /* Memasukkan padding ke dalam ukuran modal */
+}
+
+
+/* Mengatur tampilan foto yang diperbesar */
+.gambar-besar {
+    max-width: 90%; /* Membatasi lebar foto */
+    max-height: 80vh; /* Membatasi tinggi foto sesuai layar */
+    object-fit: contain; /* Mempertahankan seluruh bagian foto */
+    border-radius: 8px; /* Membuat sudut foto melengkung */
+}
+
+
+/* Mengatur keterangan foto yang diperbesar */
+#keteranganSertifikat {
+    color: white; /* Mengubah tulisan menjadi putih */
+    margin-top: 15px; /* Memberikan jarak dari foto */
+    text-align: center; /* Menempatkan tulisan di tengah */
+    line-height: 1.5; /* Mengatur jarak antarbaris */
+}
+
+
+/* Mengatur tombol untuk menutup modal */
+.tutup-sertifikat {
+    position: absolute; /* Mengatur posisi tombol secara bebas */
+    top: 15px; /* Memberikan jarak dari bagian atas */
+    right: 30px; /* Memberikan jarak dari bagian kanan */
+    color: white; /* Mengubah warna tombol menjadi putih */
+    font-size: 40px; /* Memperbesar ukuran tombol */
+    cursor: pointer; /* Menampilkan tanda klik */
+    line-height: 1; /* Mengatur tinggi baris tombol */
+}
+
+
+/* Memberikan efek ketika kursor diarahkan ke tombol tutup */
+.tutup-sertifikat:hover {
+    color: #f0b6c1; /* Mengubah warna tombol ketika diarahkan kursor */
+}
+
+
+/* ============================================= */
+/* TAMPILAN PADA LAYAR HP */
+/* ============================================= */
+
+
+@media (max-width: 600px) {
+
+    /* Mengatur kartu agar menyesuaikan layar HP */
+    #pengalaman .daftar-galeri {
+        grid-template-columns: 1fr; /* Menampilkan satu kartu dalam satu baris */
+    }
+
+    /* Mengatur ukuran foto besar pada HP */
+    .gambar-besar {
+        max-width: 100%; /* Menggunakan lebar layar yang tersedia */
+        max-height: 75vh; /* Membatasi tinggi foto */
+    }
+
+    /* Mengatur posisi tombol tutup pada HP */
+    .tutup-sertifikat {
+        top: 10px; /* Memberikan jarak dari atas */
+        right: 20px; /* Memberikan jarak dari kanan */
+    }
+
+}

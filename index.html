@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<!-- Menentukan bahwa dokumen menggunakan HTML5 -->
+<html lang="id">
+<!-- Mengatur bahasa utama website menjadi Bahasa Indonesia -->
+
+<head>
+    <!-- Menentukan kumpulan karakter agar tulisan tampil dengan benar -->
+    <meta charset="UTF-8">
+
+    <!-- Membuat tampilan website menyesuaikan ukuran layar perangkat -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Menentukan judul website yang muncul pada tab browser -->
+    <title>Biodata Diri Rahmadani</title>
+
+    <!-- Menghubungkan file HTML dengan file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- BAGIAN 1: HEADER / BERANDA -->
+
+    <!-- Membuat bagian header dan memberikan ID beranda sebagai tujuan navigasi -->
+    <header id="beranda">
+
+        <!-- Menampilkan judul utama website -->
+        <h1>BIODATA DIRI</h1>
+
+        <!-- Menampilkan kalimat pembuka di bawah judul -->
+        <p>Perkenalan Singkat Tentang Diri Saya</p>
+
+        <!-- Menyediakan tempat untuk menampilkan tanggal dan waktu melalui JavaScript -->
+        <p id="tanggal"></p>
+
+        <!-- Membuat tombol untuk mengganti mode terang dan gelap -->
+        <button id="tombolMode" type="button">Mode Gelap</button>
+
+    </header>
+
+
+    <!-- BAGIAN 2: MENU NAVIGASI -->
+
+    <!-- Tag nav digunakan untuk membungkus kumpulan tautan navigasi utama -->
+    <nav>
+
+        <!-- Membuat tautan menuju bagian beranda -->
+        <a href="#beranda">Beranda</a>
+
+        <!-- Membuat tautan menuju bagian data diri -->
+        <a href="#data-diri">Data Diri</a>
+
+        <!-- Membuat tautan menuju bagian keluarga -->
+        <a href="#keluarga">Keluarga</a>
+
+        <!-- Membuat tautan menuju bagian riwayat pendidikan -->
+        <a href="#pendidikan">Pendidikan</a>
+
+        <!-- Membuat tautan menuju bagian pengalaman -->
+        <a href="#pengalaman">Pengalaman</a>
+
+        <!-- Membuat tautan menuju bagian tentang saya -->
+        <a href="#tentang">Tentang Saya</a>
+
+    </nav>
+
+
+    <!-- BAGIAN 3: KONTEN UTAMA -->
+
+    <!-- Tag main digunakan untuk menampung isi utama website -->
+    <main>
+
+
+        <!-- BAGIAN 3.1: PROFIL SINGKAT -->
+
+        <!-- Membuat bagian profil dengan class profil untuk pengaturan CSS -->
+        <section class="profil">
+
+            <!-- Menampilkan foto profil dan memberikan teks alternatif -->
+            <img src="img profil/foto RAHMADANI.jpeg" alt="Foto Rahmadani">
+
+            <!-- Menampilkan nama sebagai judul profil -->
+            <h2>Halo, Saya Rahmadani</h2>
+
+            <!-- Menampilkan nama panggilan -->
+            <p>Nama panggilan saya Rama</p>
+
+            <!-- Menampilkan informasi status sebagai mahasiswa -->
+            <p>
+                Saya adalah mahasiswa Politeknik Amamapare
+                Prodi Teknologi Rekayasa Internet
+            </p>
+
+            <!-- Menampilkan umur yang dihitung secara otomatis oleh JavaScript -->
+            <p>Umur saya: <span class="umur"></span></p>
+
+        </section>
+
+
+        <!-- BAGIAN 3.2: DATA DIRI -->
+
+        <!-- Membuat bagian data diri dengan ID sebagai tujuan navigasi -->
+        <section id="data-diri" class="kartu">
+
+            <!-- Menampilkan judul bagian data diri -->
+            <h2>1. Data Diri</h2>
+
+            <!-- Menampilkan nama lengkap -->
+            <p><strong>Nama Lengkap:</strong> Rahmadani</p>
+
+            <!-- Menampilkan nama panggilan -->
+            <p><strong>Nama Panggilan:</strong> Rama</p>
+
+            <!-- Menampilkan tempat lahir -->
+            <p><strong>Tempat Lahir:</strong> Pomako</p>
+
+            <!-- Menghubungkan label dengan kolom tanggal lahir menggunakan atribut for -->
+            <label for="tanggalLahir">
+                <strong>Tanggal Lahir:</strong>
+            </label>
+
+            <!-- Membuat kolom pemilihan tanggal lahir -->
+            <!-- type date menampilkan pemilih tanggal -->
+            <!-- id digunakan JavaScript untuk mengambil nilai tanggal -->
+            <!-- value menentukan tanggal lahir awal -->
+            <input
+                type="date"
+                id="tanggalLahir"
+                value="2008-05-14"
+            >
+
+            <!-- Menampilkan hasil perhitungan umur secara otomatis -->
+            <p><strong>Umur:</strong> <span class="umur"></span></p>
+
+            <!-- Menampilkan jenis kelamin -->
+            <p><strong>Jenis Kelamin:</strong> Perempuan</p>
+
+            <!-- Menampilkan agama -->
+            <p><strong>Agama:</strong> Islam</p>
+
+            <!-- Menampilkan kewarganegaraan -->
+            <p><strong>Kewarganegaraan:</strong> Indonesia</p>
+
+            <!-- Menampilkan suku -->
+            <p><strong>Suku:</strong> Bugis</p>
+
+            <!-- Menampilkan golongan darah -->
+            <p><strong>Golongan Darah:</strong> O</p>
+
+            <!-- Menampilkan tinggi badan -->
+            <p><strong>Tinggi Badan:</strong> 145 cm</p>
+
+            <!-- Menampilkan berat badan -->
+            <p><strong>Berat Badan:</strong> 58 kg</p>
+
+            <!-- Menampilkan status pernikahan -->
+            <p><strong>Status:</strong> Belum Menikah</p>
+
+        </section>
+
+
+        <!-- BAGIAN 3.3: ALAMAT DAN KONTAK -->
+
+        <!-- Membuat kartu informasi alamat dan kontak -->
+        <section class="kartu">
+
+            <!-- Menampilkan judul bagian alamat dan kontak -->
+            <h2>2. Alamat dan Kontak</h2>
+
+            <!-- Menampilkan alamat asal -->
+            <p>
+                <strong>Alamat Asal:</strong>
+                Taccipi, Belakang Kantor Camat Ulaweng,
+                Kel. Cinnong, Kec. Ulaweng, Kab. Bone,
+                Sulawesi Selatan.
+            </p>
+
+            <!-- Menampilkan alamat domisili -->
+            <p>
+                <strong>Alamat Domisili:</strong>
+                Jln. Poros Pomako, Rumah depan Pertamina,
+                Kampung Pomako, Timika, Kec. Mimika Timur,
+                Kab. Mimika, Papua Tengah.
+            </p>
+
+            <!-- Menampilkan nomor WhatsApp -->
+            <p><strong>WhatsApp:</strong> 08134284****</p>
+
+            <!-- Menampilkan email pribadi -->
+            <p><strong>Email Pribadi:</strong> rahmadani00132@gmail.com</p>
+
+            <!-- Menampilkan email kampus -->
+            <p><strong>Email Kampus:</strong> poltek.amamaparetimika@gmail.com</p>
+
+            <!-- Menampilkan akun Instagram -->
+            <p><strong>Instagram:</strong> rahmad4ni_18</p>
+
+            <!-- Menampilkan akun LinkedIn -->
+            <p><strong>LinkedIn:</strong> ****</p>
+
+            <!-- Menampilkan akun GitHub -->
+            <p><strong>GitHub:</strong> ****</p>
+
+        </section>
+
+
+        <!-- BAGIAN 3.4: DATA KELUARGA -->
+
+        <!-- Membuat bagian data keluarga dengan ID untuk navigasi -->
+        <section id="keluarga" class="kartu">
+
+            <!-- Menampilkan judul bagian keluarga -->
+            <h2>3. Data Keluarga</h2>
+
+            <!-- Menampilkan nama ayah -->
+            <p><strong>Nama Ayah:</strong> Ambo Tang</p>
+
+            <!-- Menampilkan pekerjaan ayah -->
+            <p>
+                <strong>Pekerjaan Ayah:</strong>
+                Tidak bekerja (sakit stroke)
+            </p>
+
+            <!-- Menampilkan nama ibu -->
+            <p><strong>Nama Ibu:</strong> Nurhayati</p>
+
+            <!-- Menampilkan pekerjaan ibu -->
+            <p>
+                <strong>Pekerjaan Ibu:</strong>
+                Ibu rumah tangga, memiliki usaha kios
+            </p>
+
+            <!-- Menampilkan jumlah saudara -->
+            <p><strong>Jumlah Saudara:</strong> 3 orang bersaudara</p>
+
+            <!-- Menampilkan nama saudara -->
+            <p><strong>Nama Saudara:</strong> kakak Arman, saya Rahmadani, dan Adek Nur Aisyah</p>
+
+            <!-- Menampilkan nama wali -->
+            <p><strong>Nama Wali:</strong> Nurhayati</p>
+
+            <!-- Menampilkan nomor wali -->
+            <p><strong>Nomor Wali:</strong> 08134319****</p>
+
+            <!-- Menampilkan alamat orang tua -->
+            <p>
+                <strong>Alamat Orang Tua:</strong>
+                Jln. Poros Pomako, Rumah depan Pertamina,
+                Kampung Pomako, Timika, Kec. Mimika Timur,
+                Kab. Mimika, Papua Tengah.
+            </p>
+
+        </section>
+
+
+        <!-- BAGIAN 3.5: RIWAYAT PENDIDIKAN -->
+
+        <!-- Membuat bagian riwayat pendidikan dengan ID navigasi -->
+        <section id="pendidikan" class="kartu">
+
+            <!-- Menampilkan judul riwayat pendidikan -->
+            <h2>4. Riwayat Pendidikan</h2>
+
+            <!-- Membuat kotak informasi pendidikan TK atau PAUD -->
+            <div class="pendidikan-item">
+
+                <!-- Menampilkan nama jenjang pendidikan -->
+                <h3>TK / PAUD</h3>
+
+                <!-- Menampilkan nama dan lokasi sekolah -->
+                <p>Hidayatulloh Pomako, Kab. Mimika, Cendrawasi</p>
+
+                <!-- Menampilkan tahun pendidikan -->
+                <p>Tahun: 2013-2014</p>
+
+            </div>
+
+            <!-- Membuat kotak informasi pendidikan SD -->
+            <div class="pendidikan-item">
+
+                <!-- Menampilkan nama jenjang pendidikan -->
+                <h3>Sekolah Dasar</h3>
+
+                <!-- Menampilkan nama sekolah -->
+                <p>SD Inpres Pomako, Cendrawasi</p>
+
+                <!-- Menampilkan tahun pendidikan -->
+                <p>Tahun: 2014-2020</p>
+
+                <!-- Menampilkan prestasi -->
+                <p>Prestasi: Peringkat 1 umum</p>
+
+                <!-- Menampilkan kegiatan -->
+                <p>Kegiatan: Lomba gerak jalan, juara 1</p>
+
+            </div>
+
+            <!-- Membuat kotak informasi pendidikan SMP -->
+            <div class="pendidikan-item">
+
+                <!-- Menampilkan nama jenjang pendidikan -->
+                <h3>Sekolah Menengah Pertama</h3>
+
+                <!-- Menampilkan nama sekolah -->
+                <p>SMP Negeri 1 Mapurujaya</p>
+
+                <!-- Menampilkan tahun pendidikan -->
+                <p>Tahun: 2020-2023</p>
+
+                <!-- Menampilkan prestasi -->
+                <p>Prestasi: Peringkat 1 umum</p>
+
+                <!-- Menampilkan pelajaran favorit -->
+                <p>Pelajaran Favorit: IPA</p>
+
+            </div>
+
+            <!-- Membuat kotak informasi pendidikan SMK -->
+            <div class="pendidikan-item">
+
+                <!-- Menampilkan nama jenjang pendidikan -->
+                <h3>Sekolah Menengah Kejuruan</h3>
+
+                <!-- Menampilkan nama sekolah -->
+                <p>SMKS Amamapare Energi dan Pertambangan Mimika</p>
+
+                <!-- Menampilkan jurusan -->
+                <p>Jurusan: Teknik Komputer dan Jaringan</p>
+
+                <!-- Menampilkan tahun pendidikan -->
+                <p>Tahun: 2023-2026</p>
+
+                <!-- Menampilkan tempat PKL -->
+                <p>Tempat PKL: GraPARI Timika</p>
+
+            </div>
+
+            <!-- Membuat kotak informasi perguruan tinggi -->
+            <div class="pendidikan-item">
+
+                <!-- Menampilkan nama jenjang pendidikan -->
+                <h3>Perguruan Tinggi</h3>
+
+                <!-- Menampilkan nama perguruan tinggi -->
+                <p>Politeknik Amamapare</p>
+
+                <!-- Menampilkan program studi -->
+                <p>Program Studi: Teknologi Rekayasa Internet</p>
+
+                <!-- Menampilkan jenjang pendidikan -->
+                <p>Jenjang: D4</p>
+
+                <!-- Menampilkan nomor induk mahasiswa -->
+                <p>NIM: 265830340027</p>
+
+                <!-- Menampilkan tahun angkatan -->
+                <p>Angkatan: 2026</p>
+
+                <!-- Menampilkan semester -->
+                <p>Semester: 1</p>
+
+                <!-- Menampilkan status perkuliahan -->
+                <p>Status Kuliah: Aktif</p>
+
+                <!-- Menampilkan mata kuliah favorit -->
+                <p>Mata Kuliah Favorit: Telekomunikasi</p>
+
+                <!-- Menampilkan target kelulusan -->
+                <p>Target Lulus: 2030</p>
+
+            </div>
+
+        </section>
+
+
+<!-- BAGIAN 3.6: ORGANISASI DAN PENGALAMAN -->
+
+<!-- Membuat bagian pengalaman dengan ID navigasi -->
+<section id="pengalaman" class="kartu">
+
+    <!-- Menampilkan judul bagian pengalaman -->
+    <h2>5. Organisasi dan Pengalaman</h2>
+
+
+    <!-- ====================================== -->
+    <!-- INFORMASI ORGANISASI -->
+    <!-- ====================================== -->
+
+    <!-- Menampilkan nama organisasi -->
+    <p><strong>Organisasi:</strong> HIMAPRO</p>
+
+    <!-- Menampilkan tahun organisasi -->
+    <p><strong>Tahun:</strong> 2026</p>
+
+    <!-- Menampilkan jabatan -->
+    <p><strong>Jabatan:</strong> ****</p>
+
+
+    <!-- ====================================== -->
+    <!-- PRESTASI DAN SERTIFIKAT -->
+    <!-- ====================================== -->
+
+    <!-- Menampilkan judul prestasi dan sertifikat -->
+    <p><strong>Prestasi dan Sertifikat:</strong></p>
+
+    <!-- Membuat galeri foto sertifikat -->
+    <div class="daftar-galeri">
+
+        <!-- Kartu sertifikat pertama -->
+        <div class="kartu-galeri">
+
+            <!-- Foto sertifikat pertama -->
+            <img
+                src="img sertifikat/sertifikat lomba cerdas cermat.jpeg"
+                alt="Sertifikat lomba cerdas cermat"
+                class="foto-galeri"
+            >
+
+            <!-- Nama sertifikat -->
+            <h4>Sertifikat Lomba Cerdas cermat</h4>
+
+            <!-- Keterangan sertifikat -->
+            <p>Dokumentasi sertifikat Lomba</p>
+
+        </div>
+
+
+        <!-- Kartu sertifikat kedua -->
+        <div class="kartu-galeri">
+
+           <!-- Foto sertifikat kedua -->
+            <img
+                src="img sertifikat/sertifikat pkl.jpeg"
+                alt="Sertifikat pkl"
+                class="foto-galeri"
+            >
+
+            <!-- Nama sertifikat -->
+            <h4>Sertifikat Pkl</h4>
+
+            <!-- Keterangan sertifikat -->
+            <p>Dokumentasi sertifikat Pkl</p>
+
+        </div>
+
+        <!-- Kartu sertifikat ketiga -->
+        <div class="kartu-galeri">
+
+            <!-- Foto sertifikat ketiga -->
+            <img
+                src="img sertifikat/sertifikat turun lapangan.jpeg"
+                alt="Sertifikat turun lapangan"
+                class="foto-galeri"
+            >
+
+            <!-- Nama sertifikat -->
+            <h4>Sertifikat turun lapangan</h4>
+
+            <!-- Keterangan sertifikat -->
+            <p>Dokumentasi sertifikat turun lapangan ke sekolah SMA NEGERI 6 MIMIKA</p>
+
+
+        </div>
+
+    </div>
+
+    <!-- ====================================== -->
+    <!-- PENGALAMAN KERJA / PKL -->
+    <!-- ====================================== -->
+
+    <!-- Menampilkan pengalaman kerja -->
+    <p><strong>Pengalaman Kerja / PKL:</strong></p>
+
+    <!-- Membuat galeri foto pengalaman kerja atau PKL -->
+    <div class="daftar-galeri">
+
+        <!-- Kartu pengalaman PKL pertama -->
+        <div class="kartu-galeri">
+
+            <!-- Foto dokumentasi PKL pertama -->
+            <img
+                src="img pengalaman/foto pkl 1.jpeg"
+                alt="Dokumentasi Kegiatan PKL"
+                class="foto-galeri"
+            >
+
+            <!-- Nama pengalaman -->
+            <h4>Kegiatan PKL</h4>
+
+            <!-- Keterangan pengalaman -->
+            <p>Dokumentasi kegiatan selama melaksanakan PKL</p>
+
+        </div>
+
+        <!-- Kartu pengalaman PKL kedua -->
+        <div class="kartu-galeri">
+
+            <!-- Foto dokumentasi PKL kedua -->
+            <img
+                src="img pengalaman/foto pkl 2.jpeg"
+                alt="Dokumentasi Pengalaman PKL"
+                class="foto-galeri"
+            >
+
+            <!-- Nama pengalaman -->
+            <h4>Kegiatan PKL</h4>
+
+            <!-- Keterangan pengalaman -->
+            <p>Dokumentasi kegiatan selama melaksanakan PKL</p>
+
+        </div>
+
+        <!-- Kartu pengalaman PKL ketiga -->
+        <div class="kartu-galeri">
+
+            <!-- Foto dokumentasi PKL ketiga -->
+            <img
+                src="img pengalaman/foto pkl 3.jpeg"
+                alt="Dokumentasi Pengalaman PKL"
+                class="foto-galeri"
+            >
+
+            <!-- Nama pengalaman -->
+            <h4>Kegiatan PKL</h4>
+
+            <!-- Keterangan pengalaman -->
+            <p>Dokumentasi kegiatan selama melaksanakan PKL</p>
+
+        </div>
+       
+        <!-- Kartu pengalaman PKL keempat -->
+        <div class="kartu-galeri">
+
+            <!-- Foto dokumentasi PKL keempat -->
+            <img
+                src="img pengalaman/foto pkl 4.jpeg"
+                alt="Dokumentasi Pengalaman PKL"
+                class="foto-galeri"
+            >
+
+            <!-- Nama pengalaman -->
+            <h4>Kegiatan PKL</h4>
+
+            <!-- Keterangan pengalaman -->
+            <p>Dokumentasi kegiatan selama melaksanakan PKL</p>
+
+        </div>
+
+        <!-- Kartu pengalaman PKL kelima -->
+        <div class="kartu-galeri">
+
+            <!-- Foto dokumentasi PKL kelima -->
+            <img
+                src="img pengalaman/foto pkl 5.jpeg"
+                alt="Dokumentasi Pengalaman PKL"
+                class="foto-galeri"
+            >
+
+            <!-- Nama pengalaman -->
+            <h4>Kegiatan PKL</h4>
+
+            <!-- Keterangan pengalaman -->
+            <p>Dokumentasi kegiatan selama melaksanakan PKL</p>
+
+        </div>
+        
+        <!-- Kartu pengalaman PKL keenam -->
+        <div class="kartu-galeri">
+
+            <!-- Foto dokumentasi PKL keenam -->
+            <img
+                src="img pengalaman/foto pkl 6.jpeg"
+                alt="Dokumentasi Pengalaman PKL"
+                class="foto-galeri"
+            >
+
+            <!-- Nama pengalaman -->
+            <h4>Kegiatan PKL</h4>
+
+            <!-- Keterangan pengalaman -->
+            <p>Dokumentasi kegiatan selama melaksanakan PKL</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ====================================== -->
+    <!-- PROYEK -->
+    <!-- ====================================== -->
+
+    <!-- Menampilkan proyek -->
+    <p><strong>Proyek:</strong></p>
+
+    <!-- Membuat galeri foto proyek -->
+    <div class="daftar-galeri">
+
+        <!-- Kartu proyek pertama -->
+        <div class="kartu-galeri">
+
+            <!-- Foto proyek pertama -->
+            <img
+                src="img proyek/foto proyek lampu.jpeg"
+                alt="Proyek lampu"
+                class="foto-galeri"
+            >
+
+            <!-- Nama proyek -->
+            <h4>merangkai lampu paralel di bangunan kampus</h4>
+
+            <!-- Keterangan proyek -->
+            <p>membuat rangkaian lampu paralel di bangunan kampus</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ====================================== -->
+    <!-- KEAHLIAN DAN BAHASA -->
+    <!-- ====================================== -->
+
+    <!-- Menampilkan keahlian -->
+    <p><strong>Keahlian:</strong> ****</p>
+
+    <!-- Menampilkan kemampuan bahasa -->
+    <p><strong>Bahasa:</strong> ****</p>
+
+</section>
+
+
+    <!-- ====================================== -->
+    <!-- JENDELA PEMBESAR FOTO GALERI -->
+    <!-- ====================================== -->
+
+    <!-- Membuat modal untuk menampilkan foto besar -->
+    <div id="modalSertifikat" class="modal-sertifikat">
+
+    <!-- Tombol untuk menutup foto -->
+    <span id="tutupSertifikat" class="tutup-sertifikat">
+        &times;
+    </span>
+
+    <!-- Tempat menampilkan foto yang diperbesar -->
+    <img
+        id="gambarBesar"
+        class="gambar-besar"
+        alt="Foto dokumentasi"
+    >
+
+    <!-- Menampilkan keterangan foto -->
+    <p id="keteranganSertifikat"></p>
+
+    </div>
+
+
+        <!-- BAGIAN 3.7: TENTANG SAYA -->
+
+        <!-- Membuat bagian tentang saya dengan ID navigasi -->
+        <section id="tentang" class="kartu">
+
+            <!-- Menampilkan judul bagian tentang saya -->
+            <h2>6. Tentang Saya</h2>
+
+            <!-- Menampilkan hobi -->
+            <p>
+                <strong>Hobi:</strong>
+                Membaca novel, menonton anime, menggambar, dan meronce.
+            </p>
+
+            <!-- Menampilkan minat -->
+            <p>
+                <strong>Minat:</strong>
+                Berjualan dan membuat kue.
+            </p>
+
+            <!-- Menampilkan kelebihan -->
+            <p>
+                <strong>Kelebihan:</strong>
+                Mempunyai jiwa kepemimpinan.
+            </p>
+
+            <!-- Menampilkan hal yang ingin diperbaiki -->
+            <p>
+                <strong>Hal yang Ingin Diperbaiki:</strong>
+                Sikap ceroboh dan pelupa.
+            </p>
+
+            <!-- Membuat kotak khusus untuk menampilkan motto hidup -->
+            <div class="motto">
+
+                <!-- Menampilkan judul motto -->
+                <h3>Motto Hidup</h3>
+
+                <!-- Menampilkan kalimat motto hidup -->
+                <p>
+                    "Bahagia itu sederhana, cukup jadi diri sendiri aja,
+                    hidupku aturanku, dompetku kebahagiaanku."
+                </p>
+
+            </div>
+
+            <!-- Membuat kotak untuk menampilkan cerita singkat -->
+            <div class="cerita">
+
+                <!-- Menampilkan judul cerita -->
+                <h3>Cerita Singkat</h3>
+
+                <!-- Menampilkan cerita tentang diri sendiri -->
+                <p>
+                    Aku Rama anak kedua dari tiga bersaudara.
+                    Aku itu pelupa dan juga ceroboh, namun kalau sudah
+                    bahas tentang uang aku nomor satu, karena aku suka
+                    berjualan dari kecil. Aku suka sekali mencoba banyak
+                    hal jadi hobiku selalu berganti-ganti, minatku sekarang
+                    ini adalah berjualan dan juga bikin kue kalau ada waktu.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BAGIAN 3.8: FORMULIR PESAN -->
+
+        <!-- Membuat kartu yang berisi formulir pesan -->
+        <section class="kartu">
+
+            <!-- Menampilkan judul formulir -->
+            <h2>7. Formulir Pesan</h2>
+
+            <!-- Membuat formulir dengan ID agar dapat diakses JavaScript -->
+            <form id="formPesan">
+
+                <!-- Menghubungkan label Nama dengan kolom nama -->
+                <label for="nama">Nama:</label>
+
+                <!-- Membuat kolom untuk memasukkan nama -->
+                <input
+                    type="text"
+                    id="nama"
+                    placeholder="Masukkan nama"
+                >
+
+                <!-- Menghubungkan label Email dengan kolom email -->
+                <label for="email">Email:</label>
+
+                <!-- Membuat kolom untuk memasukkan alamat email -->
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Masukkan email"
+                >
+
+                <!-- Menghubungkan label Pesan dengan kolom pesan -->
+                <label for="pesan">Pesan:</label>
+
+                <!-- Membuat area untuk menuliskan pesan -->
+                <textarea
+                    id="pesan"
+                    placeholder="Tulis pesan kamu"
+                ></textarea>
+
+                <!-- Membuat tombol untuk mengirim dan memeriksa formulir -->
+                <button type="submit">Kirim Pesan</button>
+
+            </form>
+
+            <!-- Menyediakan tempat untuk menampilkan hasil validasi -->
+            <p id="hasil"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- BAGIAN 4: FOOTER -->
+
+    <!-- Membuat bagian penutup website -->
+    <footer>
+
+        <!-- Menampilkan informasi hak cipta website -->
+        <p>&copy; 2026 Biodata Rahmadani</p>
+
+    </footer>
+
+
+    <!-- BAGIAN 5: TOMBOL KEMBALI KE ATAS -->
+
+    <!-- Membuat tombol untuk mengembalikan halaman ke bagian paling atas -->
+    <button
+        id="tombolAtas"
+        type="button"
+        aria-label="Kembali ke atas"
+    >
+        ↑
+    </button>
+
+
+    <!-- BAGIAN 6: JAVASCRIPT -->
+
+    <!-- Menghubungkan file HTML dengan file JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
